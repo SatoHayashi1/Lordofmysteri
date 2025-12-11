@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: transparent; /* Заменено на transparent */
+    padding: 20px;
+    background-image: url('фото/5cd9d696b514ddb1236729c0ee6d889b.jpg');
+    background-size: cover;
+    background-position: all; /* Используйте 'center' или укажите координаты */
+    background-repeat: no-repeat;
+}
+
+nav {
+    background: rgba(63, 4, 4, 0.8); /* Добавлено значение alpha для прозрачности */
+    padding: 10px;
+    border-radius: 1px;
+    border-radius: 10px; /* Все углы скруглены на 10px */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #000000;
+}
